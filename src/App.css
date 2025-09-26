@@ -1,0 +1,56 @@
+:root{
+  --card-radius: 12px;
+}
+
+.ant-layout-header {
+  background: linear-gradient(90deg,#ffffffcc, #f5f7fbcc);
+  backdrop-filter: blur(4px);
+}
+
+.stat-grid {
+  margin-top: 8px;
+}
+
+.stat-card {
+  border-radius: var(--card-radius);
+  color: white;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(25,25,50,0.08);
+}
+
+.stat-card .stat-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.stat-title{
+  font-size:14px;
+  opacity:0.95;
+}
+.stat-value{
+  font-size:20px;
+  font-weight:700;
+}
+
+.stat-sparkline{height:36px;margin-top:8px}
+.stat-sparkline svg{width:100%;height:100%}
+
+.stat-blue{background:linear-gradient(135deg,#2f54eb,#6c8cff)}
+.stat-purple{background:linear-gradient(135deg,#722ed1,#b27bff)}
+.stat-green{background:linear-gradient(135deg,#237804,#56d364)}
+.stat-orange{background:linear-gradient(135deg,#fa8c16,#ffd591)}
+
+.chart-card{border-radius:var(--card-radius);box-shadow:0 6px 18px rgba(25,25,50,0.06)}
+.top-list-card{border-radius:var(--card-radius);box-shadow:0 6px 18px rgba(25,25,50,0.06)}
+.top-list-item{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+.score{font-weight:700;color:#555}
+
+/* Header right controls */
+.ant-layout-header > div { display:flex; align-items:center; gap:8px }
+
+.sider-logo{display:inline-flex;align-items:center;justify-content:center;border-radius:10px;padding:4px}
+
+@media (max-width: 768px){
+  .stat-card .stat-value{font-size:18px}
+}
